@@ -58,7 +58,7 @@ def serve_request(flow: Flow, my_context: dict) -> dict:  # pragma: no cover
     try:
         work_id = my_context.get("work_id", "no_work_id")
         run_id = my_context.get("run_id")
-        logger.debug(f"Started (ID:`{work_id})`")
+        logger.debug(f"Started (ID:`{work_id}`)")
 
         with flow as runner:
             runner(data=None, context=my_context)
@@ -95,6 +95,6 @@ def serve_request(flow: Flow, my_context: dict) -> dict:  # pragma: no cover
 def start_server():  # pragma: no cover
     uvicorn.run(
         "internals.core:application",
-        host="0.0.0.0",  # nosec - targetting CloudRun
+        host="0.0.0.0",  # nosec - targeting CloudRun
         port=int(os.environ.get("PORT", 8080)),
     )

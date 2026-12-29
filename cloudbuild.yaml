@@ -1,5 +1,5 @@
 steps:
-    # build the container image using doccker
+    # build the container image using docker
   - name: gcr.io/cloud-builders/docker
     args:
       [

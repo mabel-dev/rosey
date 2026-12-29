@@ -44,7 +44,7 @@ class SecretsManagerAdapter:
         """
         Retrieve a Secret from Secrets Manager
 
-        Paramters:
+        Parameters:
             secret: SecretsManagerSecretModel
                 The details of the secret
 

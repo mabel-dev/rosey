@@ -5,4 +5,4 @@ Automating GitHub Activities
 
 ----
 
-I swear on my mother's rechargable batteries.
+I swear on my mother's rechargeable batteries.
