@@ -80,7 +80,7 @@ class CloudTasksAdapter:
         """
         Create a task for a given queue with an arbitrary payload.
 
-        Paramters:
+        Parameters:
             task: CloudTasksTaskModel (or CompletionSignal)
                 The details of the request
 
@@ -149,7 +149,7 @@ class CloudTasksAdapter:
         """
         Create a task queue.
 
-        Paramters:
+        Parameters:
             queue: CloudTasksQueueModel
                 The details of the request
 
@@ -174,7 +174,7 @@ class CloudTasksAdapter:
         """
         List all task queues.
 
-        Paramters:
+        Parameters:
             location: CloudTasksQueueLocationModel
                 The details of the request
 
@@ -190,9 +190,9 @@ class CloudTasksAdapter:
     @staticmethod
     def list_queued_tasks(queue: CloudTasksQueueModel):  # pragma: no cover
         """
-        Retreive the tasks from a queue.
+        Retrieve the tasks from a queue.
 
-        Paramters:
+        Parameters:
             queue: CloudTasksQueue
 
         Yields:
